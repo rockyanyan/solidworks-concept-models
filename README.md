@@ -1,3 +1,17 @@
+<div align="center">
+
+<img src="docs/banner.png" alt="SolidWorks 概念建模成果" width="100%" />
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="badge" />
+<img src="https://img.shields.io/badge/34%20files-0ea5e9?style=for-the-badge&logo=files&logoColor=white" alt="badge" />
+<img src="https://img.shields.io/badge/ai--generated-6366f1?style=for-the-badge" alt="badge" />
+<img src="https://img.shields.io/badge/cad-6366f1?style=for-the-badge" alt="badge" />
+<img src="https://img.shields.io/badge/com--automation-6366f1?style=for-the-badge" alt="badge" />
+
+</div>
+
+---
+
 # SolidWorks 概念建模成果
 
 > 🤖 **AI 生成声明 · AI-GENERATED CONCEPT**
