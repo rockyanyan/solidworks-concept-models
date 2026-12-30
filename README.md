@@ -1,8 +1,34 @@
 # SolidWorks 概念建模成果
 
+> 🤖 **AI 生成声明 · AI-GENERATED CONCEPT**
+>
+> 本仓库中的 **iPhone 20「Horizon / 无界」概念设计和全部概念图，均由 AI 生成**。AI 代理根据一句自然语言需求，自行构想外观、确定尺寸参数、编写并执行 SolidWorks 自动化建模脚本、导出多视图渲染、排版生成设计板。
+>
+> **它不是 Apple 官方设计、不是产品预告、不是真实产品照片，也不代表任何在售或未来产品。**
+> 关键词：**虚构概念 · AI 生成 · CAD 自动化能力演示**。
+
+`AI-Generated Concept` · `Fictional Design` · `Not an Apple Product` · `Parametric SolidWorks Model`
+
 两个用 SolidWorks COM API 参数化建模的完整案例：**iPhone 20「Horizon / 无界」虚构概念机** 与 **5559-2×2P Mini-Fit Jr. 母胶壳**。所有几何均为真实三维实体，非贴图；建模脚本可直接改参数重生成。
 
-> iPhone 20 为纯虚构概念设计，与 Apple 公司无关。
+## 关于「AI 生成的概念图」
+
+这里的「AI 生成」指的是**整条设计—建模—出图链路由 AI 代理完成**，而不是用文生图扩散模型画出来的插画：
+
+| 阶段 | AI 完成的工作 | 产物 |
+| --- | --- | --- |
+| 概念构思 | 从「幻想一下 iPhone 20 的外观」出发，自拟设计语言、配色、部件布局与全部尺寸 | 设计参数与结构清单 |
+| 参数化建模 | 编写 Python 脚本，通过 COM 直连本机 SolidWorks 逐特征建模、按面着色、写自定义属性 | `models/*.SLDPRT`、`.step` |
+| 视图导出与审查 | 自动切换标准视图、导出位图、检查草图完全定义与特征错误、生成审查报告 | `previews/**/view_*.png`、`docs/*_summary.md` |
+| 概念图排版 | 对渲染图做去坐标轴、暗部提亮、裁切对齐，合成多视图设计板与参考对照图 | `iPhone20_Concept_Board.png`、`5559_photo_vs_model.png` |
+
+因此 `previews/` 下的图片是 **SolidWorks 模型视口的自动渲染截图 + AI 排版合成图**，不是摄影照片，也不是手绘或扩散模型效果图。
+
+补充说明：
+
+- **5559 端子胶壳是真实器件**，按厂商规格书还原，不属于虚构概念；但它的预览图与对照图同样由上述 AI 流程生成。
+- 全部内容仅用于 **CAD 参数化建模与 AI 自动化能力演示**，不可用作产品宣传、外观设计依据或工程制造输入。
+- 商标归各自所有者：Apple、iPhone、MagSafe（Apple Inc.），Mini-Fit Jr.、Molex（Molex LLC），SOLIDWORKS（Dassault Systèmes）。`docs/apple_logo.svg` 取自 Simple Icons，仅作徽标形态引用。
 
 ## 目录
 
@@ -64,4 +90,4 @@ python scripts/make_iphone20_board.py # 生成概念设计板
 
 ---
 
-*本仓库内容由 WorkBuddy 通过 SolidWorks 自动化生成，用于 CAD 参数化建模演示。*
+*AI-generated fictional concept. 由 WorkBuddy（AI 代理）通过 SolidWorks 自动化生成，用于 CAD 参数化建模与 AI 自动化能力演示；与 Apple 及文中提及的各品牌无关。*

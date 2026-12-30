@@ -95,12 +95,15 @@ def main():
 
     # ---------------- 标题区 ----------------
     d = ImageDraw.Draw(canvas)
-    d.rounded_rectangle((80, 54, 214, 86), radius=16, fill=(29, 29, 31))
-    d.text((98, 59), "CONCEPT  2030", font=font(15, True), fill=(255, 255, 255))
+    d.rounded_rectangle((80, 54, 306, 86), radius=16, fill=(29, 29, 31))
+    d.text((98, 59), "AI-GENERATED  CONCEPT", font=font(15, True), fill=(255, 255, 255))
     d.text((80, 104), "iPhone 20  —  Horizon", font=font(56, True), fill=INK)
     d.text((82, 178), "灵动岛前摄  ·  精确 Apple 徽标  ·  嵌入式实体按键  ·  悬浮横梁三摄  ·  原色钛金属",
            font=font(22, False, cjk=True), fill=MUTED)
-    d.text((W - 80, 128), "SOLIDWORKS PARAMETRIC MODEL", font=font(15, True), fill=MUTED, anchor="ra")
+    d.text((W - 80, 110), "FICTIONAL DESIGN · NOT AN APPLE PRODUCT",
+           font=font(15, True), fill=ACCENT, anchor="ra")
+    d.text((W - 80, 140), "SOLIDWORKS PARAMETRIC MODEL  /  2030 CONCEPT",
+           font=font(13, False), fill=MUTED, anchor="ra")
 
     # ---------------- 主卡片：背面 / 正面 / 侧面与等轴测 ----------------
     card1 = (80, 232, 660, 1010)
@@ -160,8 +163,10 @@ def main():
             d.rounded_rectangle((x0 + 22 + j * 30, 1196, x0 + 44 + j * 30, 1224),
                                 radius=6, fill=rgb, outline=(215, 218, 224), width=1)
 
-    d.text((80, 1282), "Fictional concept design · Parametric SolidWorks part · 85 fully defined sketches",
+    d.text((80, 1282), "AI-generated concept imagery · Fictional design, not an Apple product · Parametric SolidWorks part · 85 fully defined sketches",
            font=font(13), fill=MUTED)
+    d.text((W - 80, 1282), "AI 生成概念图 · 非官方设计",
+           font=font(13, False, cjk=True), fill=ACCENT, anchor="ra")
 
     canvas.convert("RGB").save(OUT, quality=95)
     print("BOARD:", OUT, os.path.getsize(OUT), "bytes")
