@@ -1,0 +1,35 @@
+{
+  "log": [
+    [
+      "01_主体胶壳",
+      2267.57
+    ],
+    [
+      "04_四个端子腔贯穿",
+      1100.84
+    ],
+    [
+      "07_上下梯形侧翼",
+      1263.21
+    ]
+  ],
+  "final_volume_mm3": 1282.61,
+  "appearance": {
+    "ok": true,
+    "expected_rgb": [
+      0.93,
+      0.93,
+      0.91
+    ],
+    "actual_rgb": [
+      0.9294117647058824,
+      0.9294117647058824,
+      0.9098039215686274
+    ],
+    "max_error": 0.0005882352941176672
+  },
+  "files": [
+    "C:\\Users\\Administrator\\WorkBuddy\\2026-12-29-14-20-18\\output\\5559-2x2P_HG_White.sldprt",
+    "C:\\Users\\Administrator\\WorkBuddy\\2026-12-29-14-20-18\\output\\5559-2x2P_HG_White.step"
+  ]
+}

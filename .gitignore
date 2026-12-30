@@ -1,0 +1,20 @@
+# SolidWorks 临时/锁文件
+~$*
+*.slddrw
+*.SLDDRW
+*.sldasm
+*.SLDASM
+
+# 未压缩的大体积预览（仓库使用 PNG）
+*.bmp
+
+# WorkBuddy 内部数据
+.workbuddy/
+*.miora
+
+# 第三方规格书（版权与体积，本地留存）
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
